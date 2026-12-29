@@ -1,0 +1,51 @@
+# Medios y exportaciones
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.aac
+*.psd
+*.aep
+*.prproj
+
+# Modelos, datasets y cachés
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.bin
+models/
+weights/
+datasets/
+cache/
+.cache/
+__pycache__/
+*.py[cod]
+
+# Entornos y dependencias locales
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Temporales y salidas
+tmp/
+temp/
+renders/
+exports/
+output/
+dist/
+build/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
